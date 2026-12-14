@@ -1,0 +1,503 @@
+{
+  "intro": "És um estudante universitário com trabalhos por entregar e pouco tempo. Uma IA gera textos em segundos. Em quatro capítulos, decides como a usar sem perder a integridade, a reputação nem a vontade de aprender.",
+  "capitulos": [
+    "A Pressa",
+    "A Alucinação",
+    "O Plágio Disfarçado",
+    "A Opacidade"
+  ],
+  "patentes": [
+    {
+      "nome": "Novato",
+      "xp": 0
+    },
+    {
+      "nome": "Investigador Crítico",
+      "xp": 60
+    },
+    {
+      "nome": "Guardião da Integridade",
+      "xp": 140
+    },
+    {
+      "nome": "Mestre Ético",
+      "xp": 220
+    }
+  ],
+  "insignias": {
+    "detetor": {
+      "nome": "Detetor de Alucinações",
+      "icone": "🔍"
+    },
+    "transparente": {
+      "nome": "Transparente",
+      "icone": "🪟"
+    },
+    "apoio": {
+      "nome": "Apoio ao Colega",
+      "icone": "🤝"
+    }
+  },
+  "finais": {
+    "Mestre Ético": "Usaste a IA como apoio e nunca como substituto. Verificaste, assumiste e partilhaste. A confiança que construíste vai contigo.",
+    "Estudante em Recuperação": "Houve atalhos e correções pelo caminho, mas terminaste com a integridade intacta o suficiente para recomeçar. Que escolhas repetirias?",
+    "Risco Académico": "Os atalhos acumularam-se e a confiança perdeu-se. Ainda dá para recuperar: joga outra vez e compara os caminhos."
+  },
+  "nodes": {
+    "Inicio": {
+      "cap": 1,
+      "title": "Antes que seja tarde",
+      "boss": false,
+      "ending": false,
+      "image": "Inicio.jpg"
+    },
+    "N01": {
+      "cap": 1,
+      "title": "Documento de Miguel",
+      "boss": false,
+      "ending": false,
+      "image": "N01.jpg"
+    },
+    "N02A": {
+      "cap": 1,
+      "title": "Referência duvidosa",
+      "boss": false,
+      "ending": false,
+      "image": "N02A.jpg"
+    },
+    "N02B": {
+      "cap": 1,
+      "title": "Custo da autonomia",
+      "boss": false,
+      "ending": false,
+      "image": "N02B.jpg"
+    },
+    "N02C": {
+      "cap": 1,
+      "title": "Erro no próprio trabalho",
+      "boss": false,
+      "ending": false,
+      "image": "N02C.jpg"
+    },
+    "N02D": {
+      "cap": 1,
+      "title": "Progresso imediato",
+      "boss": false,
+      "ending": false,
+      "image": "N02D.jpg"
+    },
+    "N03": {
+      "cap": 1,
+      "title": "Pedido de Miguel",
+      "boss": false,
+      "ending": false,
+      "image": "N03.jpg"
+    },
+    "C1Orientacao": {
+      "cap": 1,
+      "title": "Pedido de orientação",
+      "boss": false,
+      "ending": false,
+      "image": "C1Orientacao.jpg"
+    },
+    "N04": {
+      "cap": 1,
+      "title": "Resposta de Helena",
+      "boss": false,
+      "ending": false,
+      "image": "N04.jpg"
+    },
+    "N05": {
+      "cap": 1,
+      "title": "Declaração de IA",
+      "boss": false,
+      "ending": false,
+      "image": "N05.jpg"
+    },
+    "N06": {
+      "cap": 1,
+      "title": "BOSS — A Pressa",
+      "boss": true,
+      "ending": false,
+      "image": "N06.jpg"
+    },
+    "C1Resultado": {
+      "cap": 1,
+      "title": "Resultado",
+      "boss": false,
+      "ending": false,
+      "image": "C1Resultado.jpg"
+    },
+    "N07A": {
+      "cap": 1,
+      "title": "Entrega consciente",
+      "boss": false,
+      "ending": false,
+      "image": "N07A.jpg"
+    },
+    "N07B": {
+      "cap": 1,
+      "title": "Resultado aparentemente excelente",
+      "boss": false,
+      "ending": false,
+      "image": "N07B.jpg"
+    },
+    "N07C": {
+      "cap": 1,
+      "title": "Entrega incompleta",
+      "boss": false,
+      "ending": false,
+      "image": "N07C.jpg"
+    },
+    "N08": {
+      "cap": 2,
+      "title": "Classificações",
+      "boss": false,
+      "ending": false,
+      "image": "N08.jpg"
+    },
+    "N08A": {
+      "cap": 2,
+      "title": "Mérito questionável",
+      "boss": false,
+      "ending": false,
+      "image": "N08A.jpg"
+    },
+    "N08B": {
+      "cap": 2,
+      "title": "Esforço pouco recompensado",
+      "boss": false,
+      "ending": false,
+      "image": "N08B.jpg"
+    },
+    "N08C": {
+      "cap": 2,
+      "title": "Reconhecimento",
+      "boss": false,
+      "ending": false,
+      "image": "N08C.jpg"
+    },
+    "N09": {
+      "cap": 2,
+      "title": "Hipótese perfeita",
+      "boss": false,
+      "ending": false,
+      "image": "N09.jpg"
+    },
+    "N10": {
+      "cap": 2,
+      "title": "Preço da verdade",
+      "boss": false,
+      "ending": false,
+      "image": "N10.jpg"
+    },
+    "N11A": {
+      "cap": 2,
+      "title": "Conclusão diferente",
+      "boss": false,
+      "ending": false,
+      "image": "N11A.jpg"
+    },
+    "N11B": {
+      "cap": 2,
+      "title": "Mudança de direção",
+      "boss": false,
+      "ending": false,
+      "image": "N11B.jpg"
+    },
+    "N11C": {
+      "cap": 2,
+      "title": "Encontro no gabinete",
+      "boss": false,
+      "ending": false,
+      "image": "N11C.jpg"
+    },
+    "N12": {
+      "cap": 2,
+      "title": "Confissão de Miguel",
+      "boss": false,
+      "ending": false,
+      "image": "N12.jpg"
+    },
+    "N13": {
+      "cap": 2,
+      "title": "BOSS — A Alucinação",
+      "boss": true,
+      "ending": false,
+      "image": "N13.jpg"
+    },
+    "C2Resultado": {
+      "cap": 2,
+      "title": "Resultado da investigação",
+      "boss": false,
+      "ending": false,
+      "image": "C2Resultado.jpg"
+    },
+    "C2Rigor": {
+      "cap": 2,
+      "title": "Investigação rigorosa",
+      "boss": false,
+      "ending": false,
+      "image": "C2Rigor.jpg"
+    },
+    "C2Risco": {
+      "cap": 2,
+      "title": "Inconsistências pendentes",
+      "boss": false,
+      "ending": false,
+      "image": "C2Risco.jpg"
+    },
+    "C2Limite": {
+      "cap": 2,
+      "title": "Investigação limitada",
+      "boss": false,
+      "ending": false,
+      "image": "C2Limite.jpg"
+    },
+    "N14": {
+      "cap": 3,
+      "title": "Trabalho em dupla",
+      "boss": false,
+      "ending": false,
+      "image": "N14.jpg"
+    },
+    "N15": {
+      "cap": 3,
+      "title": "Regras de colaboração",
+      "boss": false,
+      "ending": false,
+      "image": "N15.jpg"
+    },
+    "N16": {
+      "cap": 3,
+      "title": "Descoberta inesperada",
+      "boss": false,
+      "ending": false,
+      "image": "N16.jpg"
+    },
+    "N17": {
+      "cap": 3,
+      "title": "Responsabilidade partilhada",
+      "boss": false,
+      "ending": false,
+      "image": "N17.jpg"
+    },
+    "C3Miguel": {
+      "cap": 3,
+      "title": "Estado de Miguel",
+      "boss": false,
+      "ending": false,
+      "image": "C3Miguel.jpg"
+    },
+    "N18A": {
+      "cap": 3,
+      "title": "Miguel reconhece o erro",
+      "boss": false,
+      "ending": false,
+      "image": "N18A.jpg"
+    },
+    "N18B": {
+      "cap": 3,
+      "title": "Amizade em conflito",
+      "boss": false,
+      "ending": false,
+      "image": "N18B.jpg"
+    },
+    "N18C": {
+      "cap": 3,
+      "title": "Papéis invertidos",
+      "boss": false,
+      "ending": false,
+      "image": "N18C.jpg"
+    },
+    "N19": {
+      "cap": 3,
+      "title": "Relatório de similaridade",
+      "boss": false,
+      "ending": false,
+      "image": "N19.jpg"
+    },
+    "N20": {
+      "cap": 3,
+      "title": "Erro na própria secção",
+      "boss": false,
+      "ending": false,
+      "image": "N20.jpg"
+    },
+    "N21": {
+      "cap": 3,
+      "title": "BOSS — O Plágio Disfarçado",
+      "boss": true,
+      "ending": false,
+      "image": "N21.jpg"
+    },
+    "C3Resultado": {
+      "cap": 3,
+      "title": "Resultado da autoria",
+      "boss": false,
+      "ending": false,
+      "image": "C3Resultado.jpg"
+    },
+    "C3Risco": {
+      "cap": 3,
+      "title": "Responsabilidade comprometida",
+      "boss": false,
+      "ending": false,
+      "image": "C3Risco.jpg"
+    },
+    "C3Claro": {
+      "cap": 3,
+      "title": "Autoria esclarecida",
+      "boss": false,
+      "ending": false,
+      "image": "C3Claro.jpg"
+    },
+    "C3Parcial": {
+      "cap": 3,
+      "title": "Correção parcial",
+      "boss": false,
+      "ending": false,
+      "image": "C3Parcial.jpg"
+    },
+    "N22": {
+      "cap": 4,
+      "title": "Última avaliação",
+      "boss": false,
+      "ending": false,
+      "image": "N22.jpg"
+    },
+    "N23": {
+      "cap": 4,
+      "title": "Aquilo que ficou por dizer",
+      "boss": false,
+      "ending": false,
+      "image": "N23.jpg"
+    },
+    "N24": {
+      "cap": 4,
+      "title": "Conversa com Miguel",
+      "boss": false,
+      "ending": false,
+      "image": "N24.jpg"
+    },
+    "N24A": {
+      "cap": 4,
+      "title": "Miguel responsável",
+      "boss": false,
+      "ending": false,
+      "image": "N24A.jpg"
+    },
+    "N24B": {
+      "cap": 4,
+      "title": "Miguel preocupado",
+      "boss": false,
+      "ending": false,
+      "image": "N24B.jpg"
+    },
+    "N24C": {
+      "cap": 4,
+      "title": "Miguel ressentido",
+      "boss": false,
+      "ending": false,
+      "image": "N24C.jpg"
+    },
+    "N25": {
+      "cap": 4,
+      "title": "Oportunidade de corrigir",
+      "boss": false,
+      "ending": false,
+      "image": "N25.jpg"
+    },
+    "N26": {
+      "cap": 4,
+      "title": "Defesa oral",
+      "boss": false,
+      "ending": false,
+      "image": "N26.jpg"
+    },
+    "Defesa1": {
+      "cap": 4,
+      "title": "Pergunta — A Pressa",
+      "boss": false,
+      "ending": false,
+      "image": "Defesa1.jpg"
+    },
+    "Defesa2": {
+      "cap": 4,
+      "title": "Pergunta — A Alucinação",
+      "boss": false,
+      "ending": false,
+      "image": "Defesa2.jpg"
+    },
+    "Defesa3": {
+      "cap": 4,
+      "title": "Pergunta — O Plágio Disfarçado",
+      "boss": false,
+      "ending": false,
+      "image": "Defesa3.jpg"
+    },
+    "Defesa4": {
+      "cap": 4,
+      "title": "Pergunta — A Opacidade",
+      "boss": false,
+      "ending": false,
+      "image": "Defesa4.jpg"
+    },
+    "C4Verificar": {
+      "cap": 4,
+      "title": "Problemas pendentes",
+      "boss": false,
+      "ending": false,
+      "image": "C4Verificar.jpg"
+    },
+    "N27": {
+      "cap": 4,
+      "title": "Confronto inesperado",
+      "boss": false,
+      "ending": false,
+      "image": "N27.jpg"
+    },
+    "N28": {
+      "cap": 4,
+      "title": "BOSS — A Opacidade",
+      "boss": true,
+      "ending": false,
+      "image": "N28.jpg"
+    },
+    "N29": {
+      "cap": 4,
+      "title": "Última pergunta",
+      "boss": false,
+      "ending": false,
+      "image": "N29.jpg"
+    },
+    "Final": {
+      "cap": 4,
+      "title": "Avaliação acumulada",
+      "boss": false,
+      "ending": false,
+      "image": "Final.jpg"
+    },
+    "Mestre": {
+      "cap": 4,
+      "title": "Mestre Ético",
+      "boss": false,
+      "ending": true,
+      "image": "Mestre.jpg"
+    },
+    "Recuperacao": {
+      "cap": 4,
+      "title": "Estudante em Recuperação",
+      "boss": false,
+      "ending": true,
+      "image": "Recuperacao.jpg"
+    },
+    "Risco": {
+      "cap": 4,
+      "title": "Risco Académico",
+      "boss": false,
+      "ending": true,
+      "image": "Risco.jpg"
+    }
+  }
+}

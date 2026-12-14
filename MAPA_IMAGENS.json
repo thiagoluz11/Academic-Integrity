@@ -1,0 +1,262 @@
+{
+  "Inicio": {
+    "titulo": "Antes que seja tarde",
+    "ficheiro": "Inicio.jpg"
+  },
+  "N01": {
+    "titulo": "Documento de Miguel",
+    "ficheiro": "N01.jpg"
+  },
+  "N02A": {
+    "titulo": "Referência duvidosa",
+    "ficheiro": "N02A.jpg"
+  },
+  "N02B": {
+    "titulo": "Custo da autonomia",
+    "ficheiro": "N02B.jpg"
+  },
+  "N02C": {
+    "titulo": "Erro no próprio trabalho",
+    "ficheiro": "N02C.jpg"
+  },
+  "N02D": {
+    "titulo": "Progresso imediato",
+    "ficheiro": "N02D.jpg"
+  },
+  "N03": {
+    "titulo": "Pedido de Miguel",
+    "ficheiro": "N03.jpg"
+  },
+  "C1Orientacao": {
+    "titulo": "Pedido de orientação",
+    "ficheiro": "C1Orientacao.jpg"
+  },
+  "N04": {
+    "titulo": "Resposta de Helena",
+    "ficheiro": "N04.jpg"
+  },
+  "N05": {
+    "titulo": "Declaração de IA",
+    "ficheiro": "N05.jpg"
+  },
+  "N06": {
+    "titulo": "BOSS — A Pressa",
+    "ficheiro": "N06.jpg"
+  },
+  "C1Resultado": {
+    "titulo": "Resultado",
+    "ficheiro": "C1Resultado.jpg"
+  },
+  "N07A": {
+    "titulo": "Entrega consciente",
+    "ficheiro": "N07A.jpg"
+  },
+  "N07B": {
+    "titulo": "Resultado aparentemente excelente",
+    "ficheiro": "N07B.jpg"
+  },
+  "N07C": {
+    "titulo": "Entrega incompleta",
+    "ficheiro": "N07C.jpg"
+  },
+  "N08": {
+    "titulo": "Classificações",
+    "ficheiro": "N08.jpg"
+  },
+  "N08A": {
+    "titulo": "Mérito questionável",
+    "ficheiro": "N08A.jpg"
+  },
+  "N08B": {
+    "titulo": "Esforço pouco recompensado",
+    "ficheiro": "N08B.jpg"
+  },
+  "N08C": {
+    "titulo": "Reconhecimento",
+    "ficheiro": "N08C.jpg"
+  },
+  "N09": {
+    "titulo": "Hipótese perfeita",
+    "ficheiro": "N09.jpg"
+  },
+  "N10": {
+    "titulo": "Preço da verdade",
+    "ficheiro": "N10.jpg"
+  },
+  "N11A": {
+    "titulo": "Conclusão diferente",
+    "ficheiro": "N11A.jpg"
+  },
+  "N11B": {
+    "titulo": "Mudança de direção",
+    "ficheiro": "N11B.jpg"
+  },
+  "N11C": {
+    "titulo": "Encontro no gabinete",
+    "ficheiro": "N11C.jpg"
+  },
+  "N12": {
+    "titulo": "Confissão de Miguel",
+    "ficheiro": "N12.jpg"
+  },
+  "N13": {
+    "titulo": "BOSS — A Alucinação",
+    "ficheiro": "N13.jpg"
+  },
+  "C2Resultado": {
+    "titulo": "Resultado da investigação",
+    "ficheiro": "C2Resultado.jpg"
+  },
+  "C2Rigor": {
+    "titulo": "Investigação rigorosa",
+    "ficheiro": "C2Rigor.jpg"
+  },
+  "C2Risco": {
+    "titulo": "Inconsistências pendentes",
+    "ficheiro": "C2Risco.jpg"
+  },
+  "C2Limite": {
+    "titulo": "Investigação limitada",
+    "ficheiro": "C2Limite.jpg"
+  },
+  "N14": {
+    "titulo": "Trabalho em dupla",
+    "ficheiro": "N14.jpg"
+  },
+  "N15": {
+    "titulo": "Regras de colaboração",
+    "ficheiro": "N15.jpg"
+  },
+  "N16": {
+    "titulo": "Descoberta inesperada",
+    "ficheiro": "N16.jpg"
+  },
+  "N17": {
+    "titulo": "Responsabilidade partilhada",
+    "ficheiro": "N17.jpg"
+  },
+  "C3Miguel": {
+    "titulo": "Estado de Miguel",
+    "ficheiro": "C3Miguel.jpg"
+  },
+  "N18A": {
+    "titulo": "Miguel reconhece o erro",
+    "ficheiro": "N18A.jpg"
+  },
+  "N18B": {
+    "titulo": "Amizade em conflito",
+    "ficheiro": "N18B.jpg"
+  },
+  "N18C": {
+    "titulo": "Papéis invertidos",
+    "ficheiro": "N18C.jpg"
+  },
+  "N19": {
+    "titulo": "Relatório de similaridade",
+    "ficheiro": "N19.jpg"
+  },
+  "N20": {
+    "titulo": "Erro na própria secção",
+    "ficheiro": "N20.jpg"
+  },
+  "N21": {
+    "titulo": "BOSS — O Plágio Disfarçado",
+    "ficheiro": "N21.jpg"
+  },
+  "C3Resultado": {
+    "titulo": "Resultado da autoria",
+    "ficheiro": "C3Resultado.jpg"
+  },
+  "C3Risco": {
+    "titulo": "Responsabilidade comprometida",
+    "ficheiro": "C3Risco.jpg"
+  },
+  "C3Claro": {
+    "titulo": "Autoria esclarecida",
+    "ficheiro": "C3Claro.jpg"
+  },
+  "C3Parcial": {
+    "titulo": "Correção parcial",
+    "ficheiro": "C3Parcial.jpg"
+  },
+  "N22": {
+    "titulo": "Última avaliação",
+    "ficheiro": "N22.jpg"
+  },
+  "N23": {
+    "titulo": "Aquilo que ficou por dizer",
+    "ficheiro": "N23.jpg"
+  },
+  "N24": {
+    "titulo": "Conversa com Miguel",
+    "ficheiro": "N24.jpg"
+  },
+  "N24A": {
+    "titulo": "Miguel responsável",
+    "ficheiro": "N24A.jpg"
+  },
+  "N24B": {
+    "titulo": "Miguel preocupado",
+    "ficheiro": "N24B.jpg"
+  },
+  "N24C": {
+    "titulo": "Miguel ressentido",
+    "ficheiro": "N24C.jpg"
+  },
+  "N25": {
+    "titulo": "Oportunidade de corrigir",
+    "ficheiro": "N25.jpg"
+  },
+  "N26": {
+    "titulo": "Defesa oral",
+    "ficheiro": "N26.jpg"
+  },
+  "Defesa1": {
+    "titulo": "Pergunta — A Pressa",
+    "ficheiro": "Defesa1.jpg"
+  },
+  "Defesa2": {
+    "titulo": "Pergunta — A Alucinação",
+    "ficheiro": "Defesa2.jpg"
+  },
+  "Defesa3": {
+    "titulo": "Pergunta — O Plágio Disfarçado",
+    "ficheiro": "Defesa3.jpg"
+  },
+  "Defesa4": {
+    "titulo": "Pergunta — A Opacidade",
+    "ficheiro": "Defesa4.jpg"
+  },
+  "C4Verificar": {
+    "titulo": "Problemas pendentes",
+    "ficheiro": "C4Verificar.jpg"
+  },
+  "N27": {
+    "titulo": "Confronto inesperado",
+    "ficheiro": "N27.jpg"
+  },
+  "N28": {
+    "titulo": "BOSS — A Opacidade",
+    "ficheiro": "N28.jpg"
+  },
+  "N29": {
+    "titulo": "Última pergunta",
+    "ficheiro": "N29.jpg"
+  },
+  "Final": {
+    "titulo": "Avaliação acumulada",
+    "ficheiro": "Final.jpg"
+  },
+  "Mestre": {
+    "titulo": "Mestre Ético",
+    "ficheiro": "Mestre.jpg"
+  },
+  "Recuperacao": {
+    "titulo": "Estudante em Recuperação",
+    "ficheiro": "Recuperacao.jpg"
+  },
+  "Risco": {
+    "titulo": "Risco Académico",
+    "ficheiro": "Risco.jpg"
+  }
+}

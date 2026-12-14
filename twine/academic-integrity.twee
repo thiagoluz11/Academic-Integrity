@@ -1,0 +1,467 @@
+:: StoryTitle
+Academic Integrity: The AI Dilemma
+
+:: StoryData
+{
+  "ifid": "A7F2C2B1-4D91-4E10-9A30-ACADEMICAI2026",
+  "format": "SugarCube",
+  "format-version": "2.37.3",
+  "start": "Inicio",
+  "zoom": 1
+}
+
+:: StoryInit
+<<set $xp = 0>>
+<<set $integridade = 100>>
+<<set $tempo = 100>>
+<<set $reputacao = 50>>
+<<set $boss = 100>>
+<<set $validouFonte = false>>
+<<set $copiou = false>>
+<<set $admitiuErro = false>>
+<<set $ajudouMiguel = false>>
+<<set $fonteFalsa = false>>
+<<set $plagio = false>>
+<<set $corrigiuPlagio = false>>
+<<set $ocultouIA = false>>
+<<set $declarouIA = false>>
+<<set $reconheceuErro = false>>
+<<set $capitulos = 0>>
+
+:: StoryStylesheet [stylesheet]
+body { background: #f3efe7; color: #202b3a; font-family: Georgia, serif; }
+#story { max-width: 860px; }
+.passage { background: #fffdf8; border: 1px solid #e4dccd; border-radius: 14px; padding: 2rem; box-shadow: 0 12px 35px rgba(34,45,58,.08); }
+h1, h2 { color: #234b68; }
+.scene { color: #9a6b3f; font: bold .75rem/1.4 Arial,sans-serif; letter-spacing: .13em; text-transform: uppercase; }
+.dialogue { border-left: 4px solid #d5a45f; padding: .6rem 1rem; background: #f8f2e8; margin: 1rem 0; }
+.boss { border: 1px solid #d8b7a5; background: #fbefea; border-radius: 10px; padding: 1rem; }
+.stats { color: #637080; font: .85rem Arial,sans-serif; border-top: 1px solid #e6e0d6; padding-top: .8rem; }
+a.link-internal { display: inline-block; margin: .45rem .35rem .2rem 0; padding: .7rem 1rem; background: #244e69; color: white; border-radius: 8px; text-decoration: none; font: bold .92rem Arial,sans-serif; }
+a.link-internal:hover { background: #b27642; }
+
+:: Inicio
+<div class="scene">Prólogo · Universidade · 22:47</div>
+<h1>O teu futuro não se gera com um clique.</h1>
+<p>O campus está quase vazio. Do lado de fora, a chuva transforma as luzes dos candeeiros em manchas douradas no passeio. Na biblioteca, restam alguns estudantes, o ruído distante de uma impressora e o zumbido constante dos computadores.</p>
+<p>És estudante universitário e tens um trabalho importante para entregar amanhã. O documento está incompleto, tens três separadores de investigação abertos e a sensação de que o tempo está a desaparecer.</p>
+<p>No ecrã, uma ferramenta de inteligência artificial oferece-se para resumir artigos, escrever parágrafos, sugerir referências e até produzir uma conclusão. Pode ser a ajuda de que precisas. Também pode criar problemas que ainda não consegues prever.</p>
+<div class="dialogue"><b>Mensagem de Miguel:</b> «Ainda estás acordado? Descobri uma maneira de acabar o trabalho em dez minutos. Confia em mim.»</div>
+<p>Antes de responderes, olhas para o documento vazio. A história começa com uma pergunta simples: como usar uma ferramenta poderosa sem lhe entregar a tua responsabilidade?</p>
+<<link "Entrar na biblioteca e começar o semestre" "C1_Entrada">><</link>>
+
+:: C1_Entrada
+<div class="scene">Capítulo 1 · A Pressa · Biblioteca</div>
+<h1>Duas horas para entregar</h1>
+<p>O relógio do computador marca 22:51. A entrega fecha às 00:59. Lês novamente as instruções do trabalho: apresentar uma análise crítica, utilizar fontes académicas e explicar o teu próprio raciocínio.</p>
+<p>Miguel aparece numa chamada de vídeo. Está no quarto, rodeado de embalagens de comida e folhas soltas. Parece entusiasmado com a sua descoberta.</p>
+<div class="dialogue"><b>Miguel:</b> «Pedi à IA para fazer a estrutura, escrever os argumentos e encontrar referências. Está praticamente pronto. Se mudares umas palavras, ninguém vai notar.»</div>
+<p>Abres o ficheiro que ele enviou. O texto é fluido, seguro e parece responder ao tema. Mas não sabes de onde vêm os argumentos nem se as referências existem.</p>
+<div class="boss"><b>Boss do capítulo: A PRESSA</b><p>Uma figura feita de relógios, notificações e folhas soltas cresce sempre que escolhes rapidez sem reflexão. A sua voz repete: «Entregar é melhor do que pensar.»</p></div>
+<<link "Ver o documento que Miguel enviou" "C1_Dilema">><</link>>
+
+:: C1_Dilema
+<div class="scene">Capítulo 1 · O primeiro dilema</div>
+<h2>O documento perfeito demais</h2>
+<p>O ficheiro tem cinco páginas. Há uma introdução convincente, três argumentos e uma bibliografia. No entanto, encontras expressões que não costumas utilizar e uma afirmação que parece não corresponder ao que o docente explicou na aula.</p>
+<p>O cursor pisca no fim do documento. Podes aproveitar o atalho, transformar o texto num ponto de partida ou fechar o ficheiro e construir o trabalho sozinho.</p>
+<p><b>O que decides fazer?</b></p>
+<<link "A — Copiar o texto e entregar dentro do prazo" "C1_Copia">><</link>>
+<<link "B — Usar como apoio e verificar os argumentos e fontes" "C1_Verifica">><</link>>
+<<link "C — Ignorar o ficheiro e começar do zero" "C1_DoZero">><</link>>
+
+:: C1_Copia
+<<set $copiou = true>><<set $integridade -= 25>><<set $tempo += 25>><<set $boss += 30>>
+<div class="scene">Capítulo 1 · Caminho A</div>
+<h2>O alívio de cinco minutos</h2>
+<p>Selecionas o texto, copias e colas no teu documento. Fazes pequenas alterações para que as frases pareçam mais próximas da tua escrita. O trabalho fica pronto muito antes do prazo.</p>
+<p>Durante alguns minutos sentes alívio. Depois, ao reler a bibliografia, percebes que não sabes se os livros e artigos citados existem. Uma das referências tem um título demasiado genérico e outra indica uma revista que nunca ouviste mencionar.</p>
+<div class="dialogue"><b>Miguel:</b> «Vês? Eu disse-te. Agora podes descansar.»</div>
+<p>Guardas o ficheiro, mas a dúvida acompanha-te até casa. A Pressa ganhou força: poupou-te tempo, mas deixou-te sem domínio sobre o que entregaste.</p>
+<<link "Avançar para a manhã seguinte" "C1_Reuniao">><</link>>
+
+:: C1_Verifica
+<<set $validouFonte = true>><<set $integridade += 10>><<set $tempo -= 18>><<set $xp += 25>><<set $boss -= 55>>
+<div class="scene">Capítulo 1 · Caminho B</div>
+<h2>Uma ajuda, não uma resposta final</h2>
+<p>Decides aproveitar a estrutura, mas não aceitas o texto como se fosse teu. Abres cada referência, procuras os títulos no catálogo da biblioteca e comparas os argumentos com os apontamentos das aulas.</p>
+<p>Duas fontes parecem legítimas. Uma não aparece em lado nenhum. Outra existe, mas não sustenta a afirmação para a qual foi utilizada. Apagas as passagens duvidosas e reescreves o argumento com as tuas próprias palavras.</p>
+<div class="dialogue"><b>Miguel:</b> «Isso dá imenso trabalho. Não era mais fácil confiar?»</div>
+<p>«Mais fácil, talvez. Mas se entregar isto, tenho de saber explicar o que lá está», respondes. A Pressa recua. Perdeste tempo, mas recuperaste controlo sobre o trabalho.</p>
+<<link "Continuar para a manhã seguinte" "C1_Encontro">><</link>>
+
+:: C1_DoZero
+<<set $integridade += 5>><<set $tempo -= 35>><<set $xp += 15>><<set $boss -= 40>>
+<div class="scene">Capítulo 1 · Caminho C</div>
+<h2>Uma página em branco</h2>
+<p>Fechas o ficheiro de Miguel. Começas por reler os apontamentos, organizar as ideias e escrever uma introdução. O trabalho avança, mas lentamente. Quando olhas para o relógio, já passou quase uma hora.</p>
+<p>Percebes que rejeitar toda a ajuda também não resolve necessariamente o problema. Podias ter utilizado a IA para gerar perguntas de investigação, organizar tópicos ou explicar um conceito difícil, desde que verificasses o resultado.</p>
+<p>Terminas uma versão simples, construída por ti. A Pressa perdeu alguma influência, mas o preço foi elevado: tens pouco tempo para rever.</p>
+<<link "Avançar para a manhã seguinte" "C1_Encontro">><</link>>
+
+:: C1_Reuniao
+<div class="scene">Capítulo 1 · Consequência</div>
+<h2>Um convite inesperado</h2>
+<p>Na manhã seguinte, recebes uma mensagem da Professora Helena. O assunto é curto: «Precisamos de conversar sobre o trabalho.»</p>
+<p>Entras no gabinete. Sobre a secretária estão impressas algumas páginas do teu documento. A professora não parece zangada, mas está preocupada.</p>
+<div class="dialogue"><b>Professora Helena:</b> «Há referências que não consigo localizar. Antes de tirar conclusões, quero ouvir-te. Como preparaste este trabalho?»</div>
+<<link "Explicar o que aconteceu e assumir a responsabilidade" "C1_Assumir">><</link>>
+<<link "Dizer que Miguel enviou o texto e que a responsabilidade é dele" "C1_Culpar">><</link>>
+
+:: C1_Assumir
+<<set $admitiuErro = true>><<set $integridade += 5>><<set $reputacao += 8>><<set $xp += 15>><<set $boss -= 25>>
+<div class="scene">Capítulo 1 · Responsabilidade</div>
+<h2>Uma conversa difícil</h2>
+<p>Explicas que recebeste um texto gerado por IA e que não verificaste todas as referências antes de o utilizar. Não tentas esconder a decisão. A professora ouve-te e pede que identifiques o que consegues confirmar.</p>
+<div class="dialogue"><b>Professora Helena:</b> «Usar uma ferramenta não elimina a tua responsabilidade. O importante agora é perceberes o que entregaste e corrigires o que for necessário.»</div>
+<p>Recebes autorização para rever o trabalho e entregar uma versão corrigida. Não é uma solução sem consequências, mas é uma oportunidade de aprender.</p>
+<<link "Seguir para o próximo desafio" "C1_Fecho">><</link>>
+
+:: C1_Culpar
+<<set $integridade -= 12>><<set $reputacao -= 18>><<set $boss += 20>>
+<div class="scene">Capítulo 1 · Responsabilidade</div>
+<h2>Passar a culpa</h2>
+<p>Dizes que Miguel te enviou o documento e que acreditaste que estava correto. A professora pergunta se foi Miguel quem submeteu o trabalho com o teu nome. Ficas em silêncio.</p>
+<div class="dialogue"><b>Professora Helena:</b> «Pedir ajuda a um colega não transfere a responsabilidade pelo que entregas. Precisamos de falar sobre as tuas decisões, não sobre encontrar alguém para culpar.»</div>
+<p>Sais do gabinete desconfortável. Miguel também fica irritado quando lhe contas a conversa. A confiança entre os dois fica abalada.</p>
+<<link "Seguir para o próximo desafio" "C1_Fecho">><</link>>
+
+:: C1_Encontro
+<div class="scene">Capítulo 1 · Consequência</div>
+<h2>O método que não conhecias</h2>
+<p>O teu trabalho recebe comentários positivos pela organização e pela clareza. Miguel aproxima-se à saída da aula, curioso com a forma como conseguiste rever as respostas da IA.</p>
+<div class="dialogue"><b>Miguel:</b> «Como é que sabes quais as partes em que podes confiar? A mim parece-me tudo igualmente convincente.»</div>
+<p>Podes mostrar-lhe um método simples de verificação ou guardar o processo para ti. A tua escolha pode influenciar a forma como ele enfrenta os próximos trabalhos.</p>
+<<link "Partilhar o método de verificação com Miguel" "C1_Partilhar">><</link>>
+<<link "Guardar o método e concentrar-me no meu trabalho" "C1_Guardar">><</link>>
+
+:: C1_Partilhar
+<<set $ajudouMiguel = true>><<set $reputacao += 12>><<set $xp += 15>><<set $boss -= 20>>
+<div class="scene">Capítulo 1 · Entre colegas</div>
+<h2>Aprender em conjunto</h2>
+<p>Mostras-lhe como pesquisar o título de um artigo, confirmar o autor, comparar a data e verificar se a fonte sustenta realmente a afirmação. Explicas que a IA pode ajudar a encontrar pistas, mas não deve ser a autoridade final.</p>
+<div class="dialogue"><b>Miguel:</b> «Nunca tinha pensado em confirmar se a referência existia mesmo. Acho que tenho de rever o meu trabalho.»</div>
+<p>A conversa não resolve todos os problemas de Miguel, mas abre uma possibilidade: em vez de competirem para acabar primeiro, podem ajudar-se a trabalhar melhor.</p>
+<<link "Fechar o primeiro capítulo" "C1_Fecho">><</link>>
+
+:: C1_Guardar
+<<set $reputacao -= 3>>
+<div class="scene">Capítulo 1 · Entre colegas</div>
+<h2>Cada um por si</h2>
+<p>Dizes que não tens tempo para explicar o processo. Miguel encolhe os ombros e volta ao telemóvel. Não fizeste nada de errado, mas perdeste a oportunidade de partilhar uma prática que poderia evitar problemas a outra pessoa.</p>
+<p>Ao sair, reparas num cartaz da biblioteca: «A literacia informacional também se aprende em comunidade.» A frase fica contigo.</p>
+<<link "Fechar o primeiro capítulo" "C1_Fecho">><</link>>
+
+:: C1_Fecho
+<<set $capitulos = 1>>
+<div class="scene">Fim do capítulo 1</div>
+<h2>A Pressa perdeu terreno — mas não desapareceu</h2>
+<p>O primeiro trabalho está entregue. Aprendeste que rapidez e qualidade nem sempre caminham juntas. No entanto, o semestre está apenas a começar e a próxima tarefa parece ainda mais exigente.</p>
+<div class="stats">XP: $xp · Integridade: $integridade · Tempo: $tempo · Reputação: $reputacao</div>
+<<link "Começar o capítulo 2: A Alucinação" "C2_Entrada">><</link>>
+
+:: C2_Entrada
+<div class="scene">Capítulo 2 · A Alucinação · Biblioteca central</div>
+<h1>A referência que ninguém encontra</h1>
+<p>Duas semanas depois, a turma prepara um trabalho de investigação. A Professora Helena pede que cada grupo apresente fontes académicas verificáveis e explique como chegou às conclusões.</p>
+<p>Na biblioteca, Miguel mostra-te uma resposta da IA. A ferramenta apresenta uma citação com nome do autor, título, ano, volume e páginas. Parece perfeita. Mas a pesquisa no catálogo não devolve resultados.</p>
+<div class="dialogue"><b>Miguel:</b> «A IA diz que está publicada numa revista conhecida. Talvez o catálogo esteja desatualizado.»</div>
+<div class="boss"><b>Boss do capítulo: A ALUCINAÇÃO</b><p>Uma criatura de livros e referências flutuantes. Apresenta informação inventada com a confiança de quem nunca duvida de si própria.</p></div>
+<<link "Examinar a referência com atenção" "C2_Dilema">><</link>>
+
+:: C2_Dilema
+<div class="scene">Capítulo 2 · O segundo dilema</div>
+<h2>Uma citação com todos os detalhes</h2>
+<p>Encontras três sinais estranhos: o DOI não abre, o nome da revista aparece escrito de duas maneiras e o título do artigo não surge em qualquer base de dados académica que consultaste.</p>
+<p>Ao mesmo tempo, o prazo aproxima-se e o grupo precisa de fechar a bibliografia. A IA responde quando lhe perguntas se a referência é real: «Sim, trata-se de uma publicação relevante.»</p>
+<p><b>Como decides agir?</b></p>
+<<link "A — Utilizar a referência porque parece credível" "C2_Acreditar">><</link>>
+<<link "B — Procurar o artigo em bases de dados e no catálogo" "C2_Verificar">><</link>>
+<<link "C — Pedir à IA mais referências e escolher outra" "C2_PedirMais">><</link>>
+
+:: C2_Acreditar
+<<set $fonteFalsa = true>><<set $integridade -= 20>><<set $tempo += 12>><<set $boss += 30>>
+<div class="scene">Capítulo 2 · Caminho A</div>
+<h2>A segurança de uma resposta errada</h2>
+<p>Incluis a referência na bibliografia. O texto fica mais completo e o grupo consegue avançar. Ninguém questiona a citação durante a reunião de preparação.</p>
+<p>Dois dias depois, uma colega tenta consultar o artigo e não consegue encontrá-lo. Envia-te uma mensagem com uma captura de ecrã das pesquisas sem resultados.</p>
+<div class="dialogue"><b>Colega:</b> «Tens a certeza de que isto existe? Procurei em todo o lado.»</div>
+<p>A Alucinação alimenta-se da confiança sem verificação. Agora tens de decidir se corriges o problema ou finges que não o viste.</p>
+<<link "Corrigir a bibliografia e avisar o grupo" "C2_Corrigir">><</link>>
+<<link "Ignorar a mensagem e manter a referência" "C2_Ignorar">><</link>>
+
+:: C2_Verificar
+<<set $validouFonte = true>><<set $integridade += 12>><<set $tempo -= 15>><<set $xp += 25>><<set $boss -= 60>>
+<div class="scene">Capítulo 2 · Caminho B</div>
+<h2>O rasto digital</h2>
+<p>Pesquisas o título entre aspas, verificas o nome do autor e consultas o catálogo da biblioteca. Experimentas também procurar o DOI. Nenhum resultado confirma a existência do artigo.</p>
+<p>Decides não utilizar a referência. Encontras, em vez disso, dois artigos reais que abordam o mesmo tema, embora com perspetivas diferentes. O grupo terá de reformular um parágrafo, mas a bibliografia passa a ser verificável.</p>
+<div class="dialogue"><b>Miguel:</b> «Então a IA inventou mesmo uma publicação inteira?»</div>
+<p>«Sim. E respondeu com confiança quando lhe pedi confirmação. É por isso que temos de verificar fora da própria ferramenta.» A Alucinação perde força.</p>
+<<link "Partilhar a descoberta com o grupo" "C2_AjudarColega">><</link>>
+
+:: C2_PedirMais
+<<set $integridade -= 8>><<set $tempo -= 5>><<set $boss += 12>>
+<div class="scene">Capítulo 2 · Caminho C</div>
+<h2>Mais respostas, a mesma dúvida</h2>
+<p>Pedes à IA mais cinco referências. Recebes uma lista extensa, com títulos e autores diferentes. Algumas parecem plausíveis, mas não tens qualquer garantia de que sejam reais.</p>
+<p>Percebes que estás a multiplicar informação sem resolver o problema inicial. Uma ferramenta que inventou uma referência pode inventar outras. Decides interromper a pesquisa automática e confirmar manualmente pelo menos uma fonte antes de continuar.</p>
+<<link "Ir verificar as referências" "C2_Verificar">><</link>>
+
+:: C2_Corrigir
+<<set $integridade += 7>><<set $reputacao += 5>><<set $xp += 15>><<set $tempo -= 18>><<set $boss -= 45>>
+<div class="scene">Capítulo 2 · Reparar o erro</div>
+<h2>Corrigir antes da entrega</h2>
+<p>Assumes que a referência foi sugerida pela IA e que não confirmaste a sua existência. Retiras a citação, procuras uma fonte real e avisas os colegas para reverem as partes que dependiam dela.</p>
+<div class="dialogue"><b>Colega:</b> «Ainda bem que vimos isto agora. Já tinha escrito metade da análise com base nessa referência.»</div>
+<p>Perdes algum tempo, mas evitas que a informação falsa se espalhe pelo trabalho. A transparência ajuda o grupo a recuperar.</p>
+<<link "Continuar para a aula" "C2_Aula">><</link>>
+
+:: C2_Ignorar
+<<set $integridade -= 15>><<set $reputacao -= 10>><<set $boss += 25>>
+<div class="scene">Capítulo 2 · Reparar o erro</div>
+<h2>O problema que fica escondido</h2>
+<p>Não respondes à colega. A entrega acontece e a referência permanece na bibliografia. Durante a apresentação, a Professora Helena pergunta onde encontraram o artigo.</p>
+<p>Ninguém consegue responder. O silêncio dura alguns segundos, mas parece muito mais longo. A professora anota a referência e pede que o grupo envie uma versão corrigida.</p>
+<<link "Enfrentar a situação na aula" "C2_Aula">><</link>>
+
+:: C2_AjudarColega
+<<set $ajudouMiguel = true>><<set $reputacao += 12>><<set $xp += 15>><<set $boss -= 20>>
+<div class="scene">Capítulo 2 · Partilhar conhecimento</div>
+<h2>Uma verificação que se espalha</h2>
+<p>Mostras ao grupo como pesquisar o título exato, confirmar o DOI e verificar a revista. Uma colega descobre que também tinha uma referência duvidosa e consegue substituí-la antes da entrega.</p>
+<p>Miguel começa a perceber que a resposta mais útil nem sempre é a mais rápida. A turma combina verificar as fontes uns dos outros antes de submeter o trabalho.</p>
+<<link "Continuar para a aula" "C2_Aula">><</link>>
+
+:: C2_Aula
+<<set $capitulos = 2>>
+<div class="scene">Fim do capítulo 2 · Aula de seminário</div>
+<h2>Uma pergunta da Professora Helena</h2>
+<p>No fim da apresentação, a professora deixa uma pergunta à turma: «Quando uma ferramenta apresenta uma informação falsa com grande confiança, quem tem a responsabilidade de a verificar?»</p>
+<p>Olhas para os colegas. A resposta parece óbvia agora, mas há duas semanas terias confiado muito mais na primeira resposta que aparecesse no ecrã.</p>
+<p>Ao saíres da sala, Miguel recebe uma mensagem de outro colega: alguém partilhou um parágrafo de um artigo e afirma que basta pedir à IA para o reescrever.</p>
+<div class="stats">XP: $xp · Integridade: $integridade · Tempo: $tempo · Reputação: $reputacao</div>
+<<link "Começar o capítulo 3: O Plágio Disfarçado" "C3_Entrada">><</link>>
+
+:: C3_Entrada
+<div class="scene">Capítulo 3 · O Plágio Disfarçado · Sala de estudo</div>
+<h1>As palavras não são tuas só porque mudaram</h1>
+<p>O novo trabalho exige uma reflexão individual sobre um artigo científico. Miguel envia-te um parágrafo longo e diz que pediu à IA para o reescrever, alterando a ordem das frases e substituindo palavras por sinónimos.</p>
+<p>O resultado parece diferente do original. No entanto, a ideia, a estrutura do argumento e até alguns exemplos continuam a pertencer ao autor do artigo.</p>
+<div class="dialogue"><b>Miguel:</b> «Agora já não é cópia literal. O detetor nem vai reconhecer.»</div>
+<div class="boss"><b>Boss do capítulo: O PLÁGIO DISFARÇADO</b><p>Uma personagem formada por páginas sobrepostas, frases recortadas e máscaras de papel. Tenta convencer-te de que mudar palavras é o mesmo que produzir conhecimento.</p></div>
+<<link "Ler o parágrafo original e a versão reescrita" "C3_Dilema">><</link>>
+
+:: C3_Dilema
+<div class="scene">Capítulo 3 · O terceiro dilema</div>
+<h2>O que significa escrever com autonomia?</h2>
+<p>Colocas os dois textos lado a lado. A versão da IA é mais curta e tem um tom diferente, mas segue a mesma sequência de ideias. Não há indicação clara da fonte original.</p>
+<p>Lembras-te das aulas: citar não é apenas evitar uma penalização. É reconhecer o trabalho intelectual de outras pessoas e permitir que o leitor encontre a origem das ideias.</p>
+<p><b>Qual é a tua decisão?</b></p>
+<<link "A — Utilizar a versão reescrita sem citar" "C3_Copiar">><</link>>
+<<link "B — Ler, compreender, escrever com as minhas palavras e citar" "C3_Reformular">><</link>>
+<<link "C — Pedir à IA que altere ainda mais o texto" "C3_Mascarar">><</link>>
+
+:: C3_Copiar
+<<set $plagio = true>><<set $integridade -= 25>><<set $tempo += 18>><<set $boss += 35>>
+<div class="scene">Capítulo 3 · Caminho A</div>
+<h2>Uma autoria que não é tua</h2>
+<p>Colas o parágrafo no trabalho. A leitura parece natural e encaixa bem na tua argumentação. Não incluis a referência porque acreditas que a transformação feita pela IA é suficiente.</p>
+<p>Quando preparas a apresentação, tentas explicar uma das ideias. Percebes que não sabes bem o que significa um conceito central. Tens o texto, mas não tens o entendimento.</p>
+<div class="dialogue"><b>Consciência:</b> «Se te perguntarem porque defendes esta ideia, consegues explicá-la?»</div>
+<p>O Plágio Disfarçado cresce. A questão deixou de ser apenas se o software deteta semelhanças: é se consegues assumir como teu um raciocínio que não construíste.</p>
+<<link "Avançar para a revisão do trabalho" "C3_Alerta">><</link>>
+
+:: C3_Reformular
+<<set $integridade += 15>><<set $tempo -= 18>><<set $xp += 25>><<set $boss -= 60>><<set $corrigiuPlagio = true>>
+<div class="scene">Capítulo 3 · Caminho B</div>
+<h2>Primeiro compreender, depois escrever</h2>
+<p>Fechas a versão reescrita e regressas ao artigo original. Sublinha as ideias centrais, anotas o que não compreendes e procuras o significado dos conceitos. Só depois escreves um parágrafo novo, com uma estrutura que reflete o teu raciocínio.</p>
+<p>Incluis a referência ao artigo e distingues claramente a ideia do autor da tua interpretação. A IA ajuda-te a rever a clareza de uma frase, mas não substitui a leitura nem decide a conclusão.</p>
+<div class="dialogue"><b>Miguel:</b> «Demoraste mais, mas agora consegues explicar o que escreveste.»</div>
+<p>O Plágio Disfarçado perde força. Não é a ausência de ferramentas que garante integridade: é a forma como reconheces e utilizas o trabalho dos outros.</p>
+<<link "Preparar a revisão com a Professora Helena" "C3_Revisao">><</link>>
+
+:: C3_Mascarar
+<<set $integridade -= 15>><<set $tempo += 8>><<set $boss += 20>><<set $plagio = true>>
+<div class="scene">Capítulo 3 · Caminho C</div>
+<h2>Uma máscara sobre outra máscara</h2>
+<p>Pedes à IA que altere ainda mais o texto. Ela troca a ordem de duas frases, muda alguns verbos e acrescenta uma expressão de ligação. A aparência muda, mas a origem das ideias continua escondida.</p>
+<p>Quando comparas os textos, percebes que estás a gastar tempo a disfarçar a dependência em vez de compreender o conteúdo. A ferramenta não pode decidir por ti o que é uma contribuição original.</p>
+<<link "Parar e reconstruir o parágrafo" "C3_Reformular">><</link>>
+
+:: C3_Alerta
+<div class="scene">Capítulo 3 · Consequência</div>
+<h2>O relatório de similaridade</h2>
+<p>Recebes um aviso da plataforma: algumas passagens apresentam uma semelhança elevada com o artigo original. A Professora Helena pede uma versão revista e uma explicação sobre as fontes utilizadas.</p>
+<p>Não é uma sentença automática. A professora quer perceber o contexto, mas espera que consigas demonstrar o teu processo de trabalho.</p>
+<<link "Explicar o erro e refazer a secção" "C3_Assumir">><</link>>
+<<link "Dizer que foi apenas uma coincidência de linguagem" "C3_Negar">><</link>>
+
+:: C3_Assumir
+<<set $integridade += 5>><<set $tempo -= 20>><<set $xp += 15>><<set $boss -= 45>><<set $corrigiuPlagio = true>>
+<div class="scene">Capítulo 3 · Recuperação</div>
+<h2>Refazer dá trabalho. Aprender também.</h2>
+<p>Explicas que utilizaste uma versão reescrita por IA sem reconhecer devidamente a fonte. A professora pede que voltes ao artigo, identifiques as ideias do autor e reconstruas a tua análise.</p>
+<div class="dialogue"><b>Professora Helena:</b> «Não quero apenas um texto diferente. Quero perceber o que compreendeste e como chegaste à tua interpretação.»</div>
+<p>Passas a tarde a rever o documento. É cansativo, mas desta vez consegues explicar cada argumento e justificar cada citação.</p>
+<<link "Continuar para o último capítulo" "C3_Fecho">><</link>>
+
+:: C3_Negar
+<<set $integridade -= 18>><<set $reputacao -= 12>><<set $boss += 18>>
+<div class="scene">Capítulo 3 · Recuperação</div>
+<h2>Uma explicação pouco convincente</h2>
+<p>Dizes que a semelhança é coincidência. A professora pede-te que expliques o argumento principal do artigo e porque escolheste aquela sequência de ideias. Não consegues responder com clareza.</p>
+<p>A professora não levanta a voz. Apenas regista que terás de voltar a apresentar o trabalho e demonstrar compreensão das fontes.</p>
+<<link "Continuar para o último capítulo" "C3_Fecho">><</link>>
+
+:: C3_Revisao
+<<set $reputacao += 8>><<set $xp += 10>><<set $boss -= 20>>
+<div class="scene">Capítulo 3 · Revisão</div>
+<h2>A bibliografia comentada</h2>
+<p>A Professora Helena pede uma pequena nota junto de cada fonte: porque a escolheste, que ideia utilizaste e como contribui para a tua análise.</p>
+<p>Entregas as tuas notas de leitura. Algumas são simples, outras mostram dúvidas que ainda precisas de resolver. Pela primeira vez, sentes que a bibliografia não é apenas uma lista no fim do documento: faz parte do teu processo de pensamento.</p>
+<<link "Continuar para o último capítulo" "C3_Fecho">><</link>>
+
+:: C3_Fecho
+<<set $capitulos = 3>>
+<div class="scene">Fim do capítulo 3</div>
+<h2>O trabalho também tem uma autoria</h2>
+<p>Ao reveres o documento, percebes que integridade académica não significa fazer tudo sozinho. Significa reconhecer contribuições, compreender o que utilizas e assumir as tuas escolhas.</p>
+<p>Falta entregar o trabalho final. No formulário da plataforma, há uma pergunta obrigatória sobre a utilização de ferramentas de inteligência artificial.</p>
+<div class="stats">XP: $xp · Integridade: $integridade · Tempo: $tempo · Reputação: $reputacao</div>
+<<link "Começar o capítulo 4: A Opacidade" "C4_Entrada">><</link>>
+
+:: C4_Entrada
+<div class="scene">Capítulo 4 · A Opacidade · Plataforma académica</div>
+<h1>O que não declaras também conta</h1>
+<p>É o último dia do semestre. O trabalho está quase pronto e a plataforma apresenta a declaração de utilização de IA. A pergunta é direta: «Utilizaste ferramentas de inteligência artificial durante a preparação deste trabalho?»</p>
+<p>Lembras-te de tudo o que aconteceu: a estrutura sugerida por Miguel, as fontes que tiveste de verificar, o parágrafo que reconstruíste e as revisões de clareza. A utilização da ferramenta não foi igual em todas as etapas.</p>
+<div class="boss"><b>Boss do capítulo: A OPACIDADE</b><p>Uma sombra translúcida que esconde documentos e apaga rastos. Sussurra que é mais simples não dizer nada e esperar que ninguém pergunte.</p></div>
+<<link "Ler a declaração e pensar no que aconteceu" "C4_Dilema">><</link>>
+
+:: C4_Dilema
+<div class="scene">Capítulo 4 · O último dilema</div>
+<h2>Uma caixa de seleção</h2>
+<p>O formulário permite assinalar «Sim» ou «Não» e acrescentar uma explicação. Não existe uma resposta automática que descreva todas as situações. Tens de ser preciso sobre o que fizeste.</p>
+<p>Se esconderes a utilização, talvez ninguém pergunte. Mas a Professora Helena pode pedir-te que expliques como construíste o trabalho. Se declarares, terás de distinguir o apoio recebido daquilo que foi efetivamente escrito, verificado e decidido por ti.</p>
+<p><b>O que escolhes?</b></p>
+<<link "A — Não declarar a utilização de IA" "C4_Ocultar">><</link>>
+<<link "B — Declarar e explicar concretamente como utilizei a IA" "C4_Declarar">><</link>>
+<<link "C — Declarar apenas que usei IA, sem dar detalhes" "C4_Vago">><</link>>
+
+:: C4_Ocultar
+<<set $ocultouIA = true>><<set $integridade -= 8>><<set $boss += 30>><<set $tempo += 5>>
+<div class="scene">Capítulo 4 · Caminho A</div>
+<h2>O silêncio parece uma solução</h2>
+<p>Selecionas «Não». O formulário aceita a resposta e a submissão fica concluída. Por um instante, sentes que evitaste uma conversa desconfortável.</p>
+<p>Alguns dias passam. Recebes uma mensagem da Professora Helena a pedir uma breve reunião para discutir o processo de elaboração do trabalho. Ela reparou em diferenças entre os teus apontamentos, as versões do documento e o texto final.</p>
+<p>A Opacidade não desapareceu. Apenas adiou o momento em que terás de explicar as tuas decisões.</p>
+<<link "Ir à reunião com a Professora Helena" "C4_Reuniao">><</link>>
+
+:: C4_Declarar
+<<set $declarouIA = true>><<set $integridade += 8>><<set $reputacao += 15>><<set $xp += 25>><<set $boss -= 60>>
+<div class="scene">Capítulo 4 · Caminho B</div>
+<h2>Explicar sem esconder</h2>
+<p>Assinalas «Sim» e descreves a utilização: pediste apoio para organizar ideias, clarificar conceitos e rever a linguagem. Explicas também que verificaste as referências, reconstruíste os argumentos e assumiste a responsabilidade pelo conteúdo final.</p>
+<p>Relês a declaração antes de submeter. Não tentas apresentar a IA como autora do trabalho, nem finges que não teve qualquer influência. Descreves o processo de forma concreta.</p>
+<div class="dialogue"><b>Mensagem da Professora Helena:</b> «Obrigada pela descrição do processo. Falaremos brevemente sobre as tuas decisões na apresentação.»</div>
+<p>A Opacidade perde força. A transparência não elimina a necessidade de demonstrar conhecimento, mas cria uma base de confiança.</p>
+<<link "Preparar a defesa oral" "C4_Defesa">><</link>>
+
+:: C4_Vago
+<<set $declarouIA = true>><<set $integridade += 2>><<set $reputacao += 3>><<set $xp += 8>><<set $boss -= 20>>
+<div class="scene">Capítulo 4 · Caminho C</div>
+<h2>Uma declaração incompleta</h2>
+<p>Assinalas «Sim» e escreves apenas: «Utilizei IA para ajudar no trabalho.» É honesto, mas não explica em que momentos a ferramenta foi utilizada nem o que fizeste para validar os resultados.</p>
+<p>A professora responde a pedir uma descrição mais concreta. Percebes que transparência não é apenas admitir que a ferramenta existe: é explicar o papel que teve no teu processo.</p>
+<<link "Preparar uma explicação mais completa" "C4_Defesa">><</link>>
+
+:: C4_Reuniao
+<div class="scene">Capítulo 4 · Consequência tardia</div>
+<h2>A conversa que ficou por ter</h2>
+<p>Na reunião, a Professora Helena coloca o teu documento ao lado de uma versão anterior. Pergunta porque existem referências que não aparecem nos apontamentos e como chegaste a determinadas formulações.</p>
+<div class="dialogue"><b>Professora Helena:</b> «Não estou a perguntar isto para te apanhar. Quero saber se compreendes o trabalho e se foste transparente sobre as ferramentas utilizadas.»</div>
+<p>Agora tens de decidir se reconheces a utilização da IA ou se manténs a resposta inicial.</p>
+<<link "Admitir que utilizei IA e explicar o processo" "C4_AdmitirTarde">><</link>>
+<<link "Manter a resposta e negar a utilização" "C4_Negar">><</link>>
+
+:: C4_AdmitirTarde
+<<set $integridade -= 3>><<set $reputacao -= 3>><<set $xp += 10>><<set $reconheceuErro = true>><<set $boss -= 35>>
+<div class="scene">Capítulo 4 · Assumir</div>
+<h2>Mais vale explicar agora</h2>
+<p>Admites que utilizaste IA e que devias ter descrito isso no formulário. Explicas as etapas em que a ferramenta te apoiou e mostras as tuas notas de verificação.</p>
+<p>A professora reconhece que estás finalmente a ser claro, mas lembra-te de que a declaração tardia não tem o mesmo valor que a transparência desde o início. Terás de completar a documentação do trabalho.</p>
+<<link "Prosseguir para a defesa final" "C4_Defesa">><</link>>
+
+:: C4_Negar
+<<set $integridade -= 25>><<set $reputacao -= 25>><<set $boss += 20>>
+<div class="scene">Capítulo 4 · Negar</div>
+<h2>A confiança quebra-se</h2>
+<p>Negas ter utilizado IA. A professora pergunta como explicas certas versões do documento e uma sequência de referências que já tinhas assinalado como problemáticas. Não consegues apresentar uma explicação consistente.</p>
+<p>A conversa termina sem uma conclusão imediata. Recebes indicação de que o caso será analisado de acordo com as regras da unidade curricular. A decisão de esconder a utilização tornou a situação mais difícil de resolver.</p>
+<<link "Prosseguir para o encerramento do semestre" "Fim">><</link>>
+
+:: C4_Defesa
+<div class="scene">Capítulo 4 · Defesa oral</div>
+<h2>Consegues explicar o teu trabalho?</h2>
+<p>A Professora Helena senta-se à tua frente com o documento aberto. Não te pede para repetir o texto. Pede que expliques três decisões: porque escolheste as fontes, como construíste o argumento e que alterações fizeste depois de receber sugestões da IA.</p>
+<p>Esta é a diferença entre ter um documento e compreender o documento. Podes mostrar o teu processo, reconhecer dúvidas e explicar o que aceitaste ou rejeitaste.</p>
+<<link "A — Explicar as fontes, as revisões e as decisões" "C4_Explicar">><</link>>
+<<link "B — Responder de forma vaga e tentar terminar rapidamente" "C4_VagoFinal">><</link>>
+
+:: C4_Explicar
+<<set $integridade += 7>><<set $reputacao += 10>><<set $xp += 25>><<set $boss -= 55>>
+<div class="scene">Capítulo 4 · Defesa oral</div>
+<h2>O conhecimento é teu</h2>
+<p>Explicas que confirmaste as referências, substituíste uma citação inventada, reconstruíste um parágrafo a partir da leitura do artigo e declaraste o apoio da IA. Mostras as notas e consegues justificar as tuas escolhas.</p>
+<div class="dialogue"><b>Professora Helena:</b> «É isso que espero de um trabalho académico: não que nunca tenhas dúvidas, mas que saibas investigar, questionar e assumir o que entregas.»</div>
+<p>A Opacidade recua. Pela primeira vez, não sentes que precisas de esconder as ferramentas que utilizaste.</p>
+<<link "Terminar o semestre" "Fim">><</link>>
+
+:: C4_VagoFinal
+<<set $reputacao -= 5>><<set $boss -= 10>>
+<div class="scene">Capítulo 4 · Defesa oral</div>
+<h2>Uma resposta que não chega</h2>
+<p>Respondes que utilizaste a IA «só para ajudar» e que o trabalho é teu. Quando a professora pergunta que fontes verificaste e que partes alteraste, tens dificuldade em dar exemplos.</p>
+<p>Não significa que todo o trabalho esteja errado, mas a tua explicação não demonstra o processo que levou ao resultado. A professora pede que envies uma reflexão complementar.</p>
+<<link "Terminar o semestre" "Fim">><</link>>
+
+:: Fim
+<<set $capitulos = 4>>
+<div class="scene">Epílogo · O fim do semestre</div>
+<h1>O que levas contigo?</h1>
+<p>O campus está mais silencioso. Os exames terminaram e os trabalhos foram entregues. Caminhas pelo corredor onde, semanas antes, Miguel te mostrou o primeiro texto gerado por IA.</p>
+<p>Percebes que não existe uma ferramenta que substitua o teu julgamento. O que muda a experiência é a forma como investigas, verificas, reconheces limites, citas fontes e assumes responsabilidade.</p>
+<<if $integridade >= 75 and $reputacao >= 65 and $declarouIA and $boss <= 0>>
+<h2>Final: Mestre Ético</h2>
+<p>Usaste a IA como apoio, questionaste respostas e assumiste as tuas decisões. A confiança que construíste não vem de nunca cometer erros, mas de saber reconhecê-los e corrigi-los.</p>
+<<elseif $integridade >= 45 and ($admitiuErro or $reconheceuErro or $corrigiuPlagio)>>
+<h2>Final: Estudante em Recuperação</h2>
+<p>Houve atalhos, dúvidas e decisões difíceis. Nem tudo correu bem, mas tiveste a capacidade de reconhecer problemas e corrigir parte do percurso. Ainda há muito para aprender — e isso também faz parte da vida académica.</p>
+<<else>>
+<h2>Final: Risco Académico</h2>
+<p>Os atalhos acumularam-se e a confiança ficou fragilizada. O semestre termina, mas as consequências das tuas escolhas não desaparecem. Podes recomeçar, experimentar outros caminhos e perceber como pequenas decisões mudam o resultado.</p>
+<</if>>
+<div class="stats">XP: $xp · Integridade: $integridade · Tempo: $tempo · Reputação: $reputacao · Influência final: $boss</div>
+<p>O teu percurso é apenas um dos caminhos possíveis. Outras decisões podem revelar consequências diferentes, relações diferentes e outra forma de chegar ao fim.</p>
+<<link "Jogar novamente e explorar outras escolhas" "Recomecar">><</link>>
+
+:: Recomecar
+<<set $xp = 0>>
+<<set $integridade = 100>>
+<<set $tempo = 100>>
+<<set $reputacao = 50>>
+<<set $boss = 100>>
+<<set $validouFonte = false>>
+<<set $copiou = false>>
+<<set $admitiuErro = false>>
+<<set $ajudouMiguel = false>>
+<<set $fonteFalsa = false>>
+<<set $plagio = false>>
+<<set $corrigiuPlagio = false>>
+<<set $ocultouIA = false>>
+<<set $declarouIA = false>>
+<<set $reconheceuErro = false>>
+<<set $capitulos = 0>>
+<<link "Recomeçar a história" "Inicio">><</link>>

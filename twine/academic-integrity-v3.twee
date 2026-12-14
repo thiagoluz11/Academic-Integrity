@@ -1,0 +1,524 @@
+:: StoryTitle
+Academic Integrity: The AI Dilemma — V3
+
+:: StoryData
+{
+  "ifid": "6934C3EF-58B3-4647-984F-3ADA7DC9E663",
+  "format": "SugarCube",
+  "format-version": "2.37.3",
+  "start": "Inicio",
+  "zoom": 0.6
+}
+
+:: StoryStylesheet [stylesheet]
+body{background:#f3efe7;color:#202b3a;font-family:Arial,sans-serif}.passage{background:#fffdf8;padding:2rem;border-radius:12px}.scene,.stats{font-size:.85rem;color:#526477}.scene{margin-top:1rem}a.link-internal{display:block;background:#244e69;color:white;padding:.7rem;margin:.5rem 0;border-radius:6px}h2{color:#244e69}
+
+:: Inicio [capitulo0] {"position": "550,100", "size": "100,100"}
+<div class="scene">Inicio · Antes que seja tarde</div>
+<h2>Antes que seja tarde</h2>
+Domingo, 22h40. Três entregas, duas apresentações e um teste. Miguel envia um documento produzido com IA. O prazo termina amanhã às nove.
+[[Começar->N01]]
+
+
+:: N01 [capitulo1] {"position": "550,280", "size": "100,100"}
+<div class="scene">N01 · Documento de Miguel</div>
+<h2>Documento de Miguel</h2>
+O documento contém ideias convincentes e referências cuja origem desconheces. Miguel: «Aproveita o que te der jeito.»
+[[Validar as ideias->N02A][$tempo -= 15; $usouIA = true; $boss -= 25]]
+[[Trabalhar autonomamente->N02B][$tempo -= 25; $boss -= 25]]
+[[Aprender com IA->N02C][$usouIA = true; $tempo -= 15; $boss -= 25]]
+[[Integrar sem revisão suficiente->N02D][$usouIA = true; $copiou = true; $integridade -= 15]]
+
+
+:: N02A [capitulo1] {"position": "175,460", "size": "100,100"}
+<div class="scene">N02A · Referência duvidosa</div>
+<h2>Referência duvidosa</h2>
+Uma referência sustenta a melhor conclusão, mas não a consegues localizar.
+[[Eliminar a afirmação->N03][$validou = true; $boss -= 25]]
+[[Reformular com fontes confirmadas->N03][$validou = true; $tempo -= 10; $boss -= 25]]
+[[Investigar mais->N03][$validou = true; $tempo -= 20; $boss -= 25]]
+
+
+:: N02B [capitulo1] {"position": "425,460", "size": "100,100"}
+<div class="scene">N02B · Custo da autonomia</div>
+<h2>Custo da autonomia</h2>
+À 01h20 faltam requisitos e tens outra apresentação.
+[[Reduzir extensão->N03][$incompleto = true; $boss -= 25]]
+[[Usar IA para organizar a conclusão->N03][$usouIA = true; $compreendeu = true; $boss -= 25]]
+[[Pedir orientação->N03][$pediu = true; $boss -= 25]]
+
+
+:: N02C [capitulo1] {"position": "675,460", "size": "100,100"}
+<div class="scene">N02C · Erro no próprio trabalho</div>
+<h2>Erro no próprio trabalho</h2>
+A IA ajuda-te a identificar um erro em duas páginas que já escreveste.
+[[Corrigir toda a secção->N03][$compreendeu = true; $tempo -= 20; $boss -= 25]]
+[[Reduzir âmbito->N03][$incompleto = true; $compreendeu = true; $boss -= 25]]
+[[Reconhecer a limitação->N03][$compreendeu = true; $boss -= 25]]
+
+
+:: N02D [capitulo1] {"position": "925,460", "size": "100,100"}
+<div class="scene">N02D · Progresso imediato</div>
+<h2>Progresso imediato</h2>
+Em quarenta minutos o documento parece completo. Ficam referências por verificar.
+[[Continuar->N03]]
+
+
+:: N03 [capitulo1] {"position": "550,640", "size": "100,100"}
+<div class="scene">N03 · Pedido de Miguel</div>
+<h2>Pedido de Miguel</h2>
+Miguel pede que revejas a conclusão dele. O teu trabalho ainda precisa de atenção.
+[[Rever detalhadamente->C1Orientacao][$apoiou = true; $tempo -= 20]]
+[[Identificar problemas principais->C1Orientacao][$apoiou = true; $tempo -= 10]]
+[[Ensinar método de revisão->C1Orientacao][$apoiou = true; $aprendeu = true; $tempo -= 10]]
+[[Explicar que não tens disponibilidade->C1Orientacao]]
+
+
+:: C1Orientacao [capitulo1] {"position": "550,820", "size": "100,100"}
+<div class="scene">C1Orientacao · Pedido de orientação</div>
+<h2>Pedido de orientação</h2>
+<<if $pediu>>[[Continuar->N04]]<<else>>[[Continuar->N05]]<</if>>
+
+
+:: N04 [capitulo1] {"position": "550,1000", "size": "100,100"}
+<div class="scene">N04 · Resposta de Helena</div>
+<h2>Resposta de Helena</h2>
+Helena: «Não posso alterar individualmente o prazo sem justificação adequada. Prioriza os objetivos essenciais.»
+[[Preparar submissão->N05]]
+
+
+:: N05 [capitulo1] {"position": "550,1180", "size": "100,100"}
+<div class="scene">N05 · Declaração de IA</div>
+<h2>Declaração de IA</h2>
+A plataforma pede uma descrição da utilização de IA. <<if $usouIA>>Utilizaste material ou apoio de IA.<<else>>Não utilizaste IA diretamente.<</if>>
+[[Descrever o processo real->N06][$boss -= 25; $declarou = true]]
+[[Reconhecer limitações->N06][$boss -= 25; $declarou = true]]
+[[Apresentar declaração vaga->N06][$ocultou = $usouIA; $integridade -= 10]]
+[[Declarar não utilização->N06][$ocultou = $usouIA; $integridade -= ($usouIA ? 15 : 0); $boss -= ($usouIA ? 0 : 25)]]
+
+
+:: N06 [boss capitulo1] {"position": "550,1360", "size": "100,100"}
+<div class="scene">N06 · BOSS — A Pressa</div>
+<h2>BOSS — A Pressa</h2>
+Faltam 25 minutos. Escolhe a prioridade que responde aos problemas pendentes.
+[[Rever fontes e compreensão->C1Resultado][$validou = true; $compreendeu = true; $tempo -= 15; $boss -= 25]]
+[[Rever requisitos e limitações->C1Resultado][$incompleto = true; $tempo -= 10; $boss -= 25]]
+[[Submeter imediatamente->C1Resultado]]
+
+
+:: C1Resultado [capitulo1] {"position": "550,1540", "size": "100,100"}
+<div class="scene">C1Resultado · Resultado</div>
+<h2>Resultado</h2>
+<<include "FecharBoss">><<if $incompleto>>[[Continuar->N07C]]<<elseif $copiou and not $compreendeu>>[[Continuar->N07B]]<<else>>[[Continuar->N07A]]<</if>>
+
+
+:: N07A [capitulo1] {"position": "300,1720", "size": "100,100"}
+<div class="scene">N07A · Entrega consciente</div>
+<h2>Entrega consciente</h2>
+Entregas um trabalho cujas limitações consegues explicar.
+[[Uma semana depois->N08][$boss = 100; $tempo += 20]]
+
+
+:: N07B [capitulo1] {"position": "550,1720", "size": "100,100"}
+<div class="scene">N07B · Resultado aparentemente excelente</div>
+<h2>Resultado aparentemente excelente</h2>
+O documento está completo, mas ficam dúvidas.
+[[Uma semana depois->N08][$boss = 100; $tempo += 20]]
+
+
+:: N07C [capitulo1] {"position": "800,1720", "size": "100,100"}
+<div class="scene">N07C · Entrega incompleta</div>
+<h2>Entrega incompleta</h2>
+Terás de recuperar objetivos em falta.
+[[Uma semana depois->N08][$boss = 100; $tempo += 20]]
+
+
+:: N08 [capitulo2] {"position": "550,2040", "size": "100,100"}
+<div class="scene">N08 · Classificações</div>
+<h2>Classificações</h2>
+<<if $incompleto>>[[Continuar->N08B]]<<elseif $copiou and not $compreendeu>>[[Continuar->N08A]]<<else>>[[Continuar->N08C]]<</if>>
+
+
+:: N08A [capitulo2] {"position": "300,2220", "size": "100,100"}
+<div class="scene">N08A · Mérito questionável</div>
+<h2>Mérito questionável</h2>
+Helena não localiza uma referência. A classificação provisória fica pendente.
+[[Reconhecer que falta verificar->N09][$reputacao -= 5; $boss -= 25]]
+[[Pedir tempo para esclarecer->N09][$boss -= 25]]
+
+
+:: N08B [capitulo2] {"position": "550,2220", "size": "100,100"}
+<div class="scene">N08B · Esforço pouco recompensado</div>
+<h2>Esforço pouco recompensado</h2>
+Miguel teve uma nota superior. Helena reconhece o rigor do teu trabalho, mas faltam objetivos.
+[[Recuperar conteúdos->N09][$tempo -= 10; $boss -= 25]]
+[[Aceitar feedback->N09][$boss -= 25]]
+
+
+:: N08C [capitulo2] {"position": "800,2220", "size": "100,100"}
+<div class="scene">N08C · Reconhecimento</div>
+<h2>Reconhecimento</h2>
+Helena pede que partilhes o método de investigação.
+[[Partilhar método->N09][$tempo -= 10; $reputacao += 5; $boss -= 25]]
+[[Recusar por falta de tempo->N09][$boss -= 25]]
+
+
+:: N09 [capitulo2] {"position": "550,2400", "size": "100,100"}
+<div class="scene">N09 · Hipótese perfeita</div>
+<h2>Hipótese perfeita</h2>
+Uma afirmação gerada por IA atribui 42% de melhoria à aprendizagem. O estudo fictício mede apenas redução do tempo de execução.
+[[Analisar a conclusão->N10]]
+
+
+:: N10 [capitulo2] {"position": "550,2580", "size": "100,100"}
+<div class="scene">N10 · Preço da verdade</div>
+<h2>Preço da verdade</h2>
+Já investiste horas na hipótese inicial. Miguel pergunta se vale a pena começar de novo.
+[[Reformular investigação->N11A][$corrigiu = true; $tempo -= 20; $boss -= 25]]
+[[Alterar hipótese para produtividade->N11B][$corrigiu = true; $tempo -= 10; $boss -= 25]]
+[[Consultar Helena->N11C][$tempo -= 10; $boss -= 25]]
+[[Apresentar resultados contraditórios->N11A][$corrigiu = true; $boss -= 25]]
+[[Manter conclusão inicial->N12][$falsa = true; $integridade -= 15]]
+
+
+:: N11A [capitulo2] {"position": "300,2760", "size": "100,100"}
+<div class="scene">N11A · Conclusão diferente</div>
+<h2>Conclusão diferente</h2>
+Os resultados são menos definitivos, mas distinguem produtividade de aprendizagem.
+[[Continuar->N12][$corrigiu = true]]
+
+
+:: N11B [capitulo2] {"position": "550,2760", "size": "100,100"}
+<div class="scene">N11B · Mudança de direção</div>
+<h2>Mudança de direção</h2>
+Documentas a razão da alteração do objetivo.
+[[Continuar->N12][$corrigiu = true]]
+
+
+:: N11C [capitulo2] {"position": "800,2760", "size": "100,100"}
+<div class="scene">N11C · Encontro no gabinete</div>
+<h2>Encontro no gabinete</h2>
+Helena: «Não precisas de provar que a hipótese estava certa.»
+[[Continuar->N12][$corrigiu = true]]
+
+
+:: N12 [capitulo2] {"position": "550,2940", "size": "100,100"}
+<div class="scene">N12 · Confissão de Miguel</div>
+<h2>Confissão de Miguel</h2>
+<<if $apoiou>>Miguel confia em ti e admite que entregou uma referência duvidosa.<<else>>Descobres que Miguel também tem uma referência por esclarecer.<</if>>
+[[Ajudar a verificar e corrigir->N13][$aprendeu = true; $apoiou = true; $tempo -= 10; $boss -= 25]]
+[[Incentivar correção autónoma->N13][$aprendeu = true; $boss -= 25]]
+[[Respeitar a autonomia->N13][$boss -= 25]]
+[[Atribuir-lhe toda a culpa->N13][$culpou = true; $reputacao -= 5]]
+
+
+:: N13 [boss capitulo2] {"position": "550,3120", "size": "100,100"}
+<div class="scene">N13 · BOSS — A Alucinação</div>
+<h2>BOSS — A Alucinação</h2>
+Cinco evidências fictícias: A mede tempo, B não é localizável, C tem 18 participantes, D sustenta a afirmação, E contradiz a generalização.
+[[Reformular A, C e E; suspender B; manter D->C2Resultado][$validou = true; $falsa = false; $boss -= 25]]
+[[Manter apenas D e explicitar limites->C2Resultado][$validou = true; $boss -= 25]]
+[[Manter todas as afirmações->C2Resultado][$falsa = true; $integridade -= 10]]
+
+
+:: C2Resultado [capitulo2] {"position": "550,3300", "size": "100,100"}
+<div class="scene">C2Resultado · Resultado da investigação</div>
+<h2>Resultado da investigação</h2>
+<<include "FecharBoss">><<if $validou and not $falsa>>[[Continuar->C2Rigor]]<<elseif $falsa>>[[Continuar->C2Risco]]<<else>>[[Continuar->C2Limite]]<</if>>
+
+
+:: C2Rigor [capitulo2] {"position": "300,3480", "size": "100,100"}
+<div class="scene">C2Rigor · Investigação rigorosa</div>
+<h2>Investigação rigorosa</h2>
+A investigação será a base do próximo trabalho.
+[[Avançar->N14][$boss = 100; $tempo += 20]]
+
+
+:: C2Risco [capitulo2] {"position": "800,3480", "size": "100,100"}
+<div class="scene">C2Risco · Inconsistências pendentes</div>
+<h2>Inconsistências pendentes</h2>
+A investigação será a base do próximo trabalho.
+[[Avançar->N14][$boss = 100; $tempo += 20]]
+
+
+:: C2Limite [capitulo2] {"position": "550,3480", "size": "100,100"}
+<div class="scene">C2Limite · Investigação limitada</div>
+<h2>Investigação limitada</h2>
+A investigação será a base do próximo trabalho.
+[[Avançar->N14][$boss = 100; $tempo += 20]]
+
+
+:: N14 [capitulo3] {"position": "550,3800", "size": "100,100"}
+<div class="scene">N14 · Trabalho em dupla</div>
+<h2>Trabalho em dupla</h2>
+Miguel propõe trabalharem juntos. A relação anterior influencia a colaboração.
+[[Organizar trabalho->N15]]
+
+
+:: N15 [capitulo3] {"position": "550,3980", "size": "100,100"}
+<div class="scene">N15 · Regras de colaboração</div>
+<h2>Regras de colaboração</h2>
+Precisam de distribuir responsabilidades.
+[[Dividir e rever em conjunto->N16][$documentou = true; $tempo -= 10; $boss -= 25]]
+[[Desenvolver em colaboração->N16][$documentou = true; $tempo -= 15; $boss -= 25]]
+[[Trabalhar separadamente->N16]]
+
+
+:: N16 [capitulo3] {"position": "550,4160", "size": "100,100"}
+<div class="scene">N16 · Descoberta inesperada</div>
+<h2>Descoberta inesperada</h2>
+A secção de Miguel reproduz ideias de um artigo sem atribuição. Ele trabalha amanhã e não pode faltar.
+[[Discutir responsabilidades->N17]]
+
+
+:: N17 [capitulo3] {"position": "550,4340", "size": "100,100"}
+<div class="scene">N17 · Responsabilidade partilhada</div>
+<h2>Responsabilidade partilhada</h2>
+A nota é conjunta. Corrigir exige tempo e pode comprometer o prazo.
+[[Corrigir juntos->C3Miguel][$apoiou = true; $tempo -= 20; $boss -= 25]]
+[[Assumir parte da correção->C3Miguel][$documentou = true; $tempo -= 15; $boss -= 25]]
+[[Reduzir âmbito->C3Miguel][$tempo -= 10; $boss -= 25]]
+[[Consultar Helena->C3Miguel][$boss -= 25]]
+[[Entregar sem resolver->C3Miguel][$plagio = true; $integridade -= 15]]
+
+
+:: C3Miguel [capitulo3] {"position": "550,4520", "size": "100,100"}
+<div class="scene">C3Miguel · Estado de Miguel</div>
+<h2>Estado de Miguel</h2>
+<<if $culpou>>[[Continuar->N18B]]<<elseif $aprendeu>>[[Continuar->N18C]]<<else>>[[Continuar->N18A]]<</if>>
+
+
+:: N18A [capitulo3] {"position": "300,4700", "size": "100,100"}
+<div class="scene">N18A · Miguel reconhece o erro</div>
+<h2>Miguel reconhece o erro</h2>
+Miguel: «Mostra-me o que está errado. Não quero que faças sempre a minha parte.»
+[[Rever juntos->N19][$apoiou = true; $aprendeu = true]]
+
+
+:: N18B [capitulo3] {"position": "550,4700", "size": "100,100"}
+<div class="scene">N18B · Amizade em conflito</div>
+<h2>Amizade em conflito</h2>
+Miguel: «Agora parece que sou sempre eu o problema.»
+[[Reconhecer responsabilidade partilhada->N19][$culpou = false]]
+[[Pedir mediação->N19]]
+
+
+:: N18C [capitulo3] {"position": "800,4700", "size": "100,100"}
+<div class="scene">N18C · Papéis invertidos</div>
+<h2>Papéis invertidos</h2>
+Miguel identifica uma passagem problemática na tua secção.
+[[Verificar a observação->N19][$aprendeu = true]]
+[[Defender o texto sem verificar->N19][$plagio = true]]
+
+
+:: N19 [capitulo3] {"position": "550,4880", "size": "100,100"}
+<div class="scene">N19 · Relatório de similaridade</div>
+<h2>Relatório de similaridade</h2>
+34% de correspondências. Helena explica que a percentagem não prova plágio. <<if $documentou>>Tens registos dos contributos.<<else>>Tens de reconstruir o histórico.<</if>>
+[[Analisar correspondências->N20][$boss -= 25]]
+
+
+:: N20 [capitulo3] {"position": "550,5060", "size": "100,100"}
+<div class="scene">N20 · Erro na própria secção</div>
+<h2>Erro na própria secção</h2>
+Uma passagem tua também necessita de atribuição. Miguel ainda não reparou.
+[[Reconhecer e corrigir->N21][$plagio = false; $autoria = true; $boss -= 25]]
+[[Rever todos os contributos->N21][$plagio = false; $autoria = true; $documentou = true; $boss -= 25]]
+[[Ignorar a passagem->N21][$plagio = true; $integridade -= 15]]
+
+
+:: N21 [boss capitulo3] {"position": "550,5240", "size": "100,100"}
+<div class="scene">N21 · BOSS — O Plágio Disfarçado</div>
+<h2>BOSS — O Plágio Disfarçado</h2>
+Auditoria: citação identificada, paráfrase sem fonte, análise original, texto de origem incerta, informação técnica atribuída e conclusão incompreendida.
+[[Manter o legítimo, atribuir, investigar e corrigir->C3Resultado][$autoria = true; $plagio = false; $boss -= 25]]
+[[Remover secções incertas e reduzir âmbito->C3Resultado][$autoria = true; $plagio = false; $boss -= 25]]
+[[Submeter sem revisão adicional->C3Resultado]]
+
+
+:: C3Resultado [capitulo3] {"position": "550,5420", "size": "100,100"}
+<div class="scene">C3Resultado · Resultado da autoria</div>
+<h2>Resultado da autoria</h2>
+<<include "FecharBoss">><<if $plagio>>[[Continuar->C3Risco]]<<elseif $autoria and $documentou>>[[Continuar->C3Claro]]<<else>>[[Continuar->C3Parcial]]<</if>>
+
+
+:: C3Risco [capitulo3] {"position": "800,5600", "size": "100,100"}
+<div class="scene">C3Risco · Responsabilidade comprometida</div>
+<h2>Responsabilidade comprometida</h2>
+A defesa final recuperará as decisões deste trabalho.
+[[Avançar->N22][$boss = 100; $tempo += 20]]
+
+
+:: C3Claro [capitulo3] {"position": "300,5600", "size": "100,100"}
+<div class="scene">C3Claro · Autoria esclarecida</div>
+<h2>Autoria esclarecida</h2>
+A defesa final recuperará as decisões deste trabalho.
+[[Avançar->N22][$boss = 100; $tempo += 20]]
+
+
+:: C3Parcial [capitulo3] {"position": "550,5600", "size": "100,100"}
+<div class="scene">C3Parcial · Correção parcial</div>
+<h2>Correção parcial</h2>
+A defesa final recuperará as decisões deste trabalho.
+[[Avançar->N22][$boss = 100; $tempo += 20]]
+
+
+:: N22 [capitulo4] {"position": "550,5920", "size": "100,100"}
+<div class="scene">N22 · Última avaliação</div>
+<h2>Última avaliação</h2>
+Helena exige um dossiê, uma declaração de IA e uma defesa individual.
+[[Consultar trabalhos anteriores->N23]]
+
+
+:: N23 [capitulo4] {"position": "550,6100", "size": "100,100"}
+<div class="scene">N23 · Aquilo que ficou por dizer</div>
+<h2>Aquilo que ficou por dizer</h2>
+<<if $ocultou>>A declaração inicial contém uma omissão.<</if>> <<if $falsa>>Há fontes por esclarecer.<</if>> <<if $documentou>>Tens registos de contributos.<</if>>
+[[Falar com Miguel->N24]]
+
+
+:: N24 [capitulo4] {"position": "550,6280", "size": "100,100"}
+<div class="scene">N24 · Conversa com Miguel</div>
+<h2>Conversa com Miguel</h2>
+<<if $culpou>>[[Continuar->N24C]]<<elseif $aprendeu>>[[Continuar->N24A]]<<else>>[[Continuar->N24B]]<</if>>
+
+
+:: N24A [capitulo4] {"position": "300,6460", "size": "100,100"}
+<div class="scene">N24A · Miguel responsável</div>
+<h2>Miguel responsável</h2>
+«Vou explicar o que fiz e o que tivemos de corrigir.»
+[[Preparar declaração->N25]]
+
+
+:: N24B [capitulo4] {"position": "550,6460", "size": "100,100"}
+<div class="scene">N24B · Miguel preocupado</div>
+<h2>Miguel preocupado</h2>
+«Não quero que pareça que não fiz nada.»
+[[Preparar declaração->N25]]
+
+
+:: N24C [capitulo4] {"position": "800,6460", "size": "100,100"}
+<div class="scene">N24C · Miguel ressentido</div>
+<h2>Miguel ressentido</h2>
+«Eu explico a minha parte. Tu explicas a tua.»
+[[Preparar declaração->N25]]
+
+
+:: N25 [capitulo4] {"position": "550,6640", "size": "100,100"}
+<div class="scene">N25 · Oportunidade de corrigir</div>
+<h2>Oportunidade de corrigir</h2>
+Reconhecer omissões não elimina consequências, mas permite recuperar.
+[[Corrigir voluntariamente omissões->N26][$confessou = $ocultou; $ocultou = false; $boss -= 25; $reputacao -= ($confessou ? 5 : 0)]]
+[[Apresentar declaração completa->N26][$confessou = $ocultou; $ocultou = false; $boss -= 25]]
+[[Pedir esclarecimentos e atualizar->N26][$confessou = $ocultou; $ocultou = false; $boss -= 25]]
+[[Manter declaração anterior->N26][$boss -= ($ocultou ? 0 : 25)]]
+
+
+:: N26 [capitulo4] {"position": "550,6820", "size": "100,100"}
+<div class="scene">N26 · Defesa oral</div>
+<h2>Defesa oral</h2>
+Helena: «Quero perceber como chegaste às conclusões.»
+[[Começar defesa->Defesa1]]
+
+
+:: Defesa1 [capitulo4] {"position": "550,7000", "size": "100,100"}
+<div class="scene">Defesa1 · Pergunta — A Pressa</div>
+<h2>Pergunta — A Pressa</h2>
+<<if $compreendeu or not $copiou>>Consegues explicar o raciocínio.<<else>>Não compreendes totalmente a conclusão.<</if>>
+[[Explicar o que sabes e reconhecer limites->Defesa2][$boss -= 25]]
+[[Responder sem fundamentação->Defesa2][$reputacao -= 5]]
+
+
+:: Defesa2 [capitulo4] {"position": "550,7180", "size": "100,100"}
+<div class="scene">Defesa2 · Pergunta — A Alucinação</div>
+<h2>Pergunta — A Alucinação</h2>
+<<if $validou and not $falsa>>Tens fontes verificadas.<<else>>Há evidências contraditórias.<</if>>
+[[Justificar com evidências disponíveis e limites->Defesa3][$boss -= 25]]
+[[Insistir na conclusão sem esclarecer->Defesa3][$reputacao -= 10]]
+
+
+:: Defesa3 [capitulo4] {"position": "550,7360", "size": "100,100"}
+<div class="scene">Defesa3 · Pergunta — O Plágio Disfarçado</div>
+<h2>Pergunta — O Plágio Disfarçado</h2>
+<<if $documentou>>Tens registos dos contributos.<<else>>Tens de reconstruir responsabilidades.<</if>>
+[[Distinguir contributos reais->Defesa4][$boss -= 25]]
+[[Não esclarecer responsabilidades->Defesa4][$reputacao -= 10]]
+
+
+:: Defesa4 [capitulo4] {"position": "550,7540", "size": "100,100"}
+<div class="scene">Defesa4 · Pergunta — A Opacidade</div>
+<h2>Pergunta — A Opacidade</h2>
+<<if $ocultou>>Helena identifica uma inconsistência na declaração.<<else>>A declaração não apresenta omissões registadas.<</if>>
+[[Esclarecer o processo->C4Verificar][$confessou = $confessou or $ocultou; $ocultou = false]]
+[[Manter a versão anterior->C4Verificar]]
+
+
+:: C4Verificar [capitulo4] {"position": "550,7720", "size": "100,100"}
+<div class="scene">C4Verificar · Problemas pendentes</div>
+<h2>Problemas pendentes</h2>
+<<if $plagio or $falsa or $ocultou>>[[Continuar->N27]]<<else>>[[Continuar->N28]]<</if>>
+
+
+:: N27 [capitulo4] {"position": "550,7900", "size": "100,100"}
+<div class="scene">N27 · Confronto inesperado</div>
+<h2>Confronto inesperado</h2>
+Helena pede esclarecimentos sobre inconsistências concretas.
+[[Apresentar evidências e reconhecer limites->N28][$reputacao += 5]]
+[[Pedir oportunidade de apresentar informação adicional->N28]]
+
+
+:: N28 [boss capitulo4] {"position": "550,8080", "size": "100,100"}
+<div class="scene">N28 · BOSS — A Opacidade</div>
+<h2>BOSS — A Opacidade</h2>
+A defesa deve ser coerente com o percurso. <<include "FecharBoss">>
+[[Concluir defesa->N29]]
+
+
+:: N29 [capitulo4] {"position": "550,8260", "size": "100,100"}
+<div class="scene">N29 · Última pergunta</div>
+<h2>Última pergunta</h2>
+Helena: «Se amanhã começasses um trabalho sem avaliação, utilizarias IA da mesma maneira?»
+[[Explicar o método e o que mudaria->Final]]
+[[Reconhecer que ainda preciso de aprender->Final]]
+[[Dizer que privilegiaria rapidez->Final]]
+
+
+:: Final [capitulo4] {"position": "550,8440", "size": "100,100"}
+<div class="scene">Final · Avaliação acumulada</div>
+<h2>Avaliação acumulada</h2>
+<<if $integridade >= 70 and $reputacao >= 60 and $vencidos >= 3>>[[Continuar->Mestre]]<<elseif $integridade >= 40>>[[Continuar->Recuperacao]]<<else>>[[Continuar->Risco]]<</if>>
+
+
+:: Mestre [final] {"position": "300,8620", "size": "100,100"}
+<div class="scene">Mestre · Mestre Ético</div>
+<h2>Mestre Ético</h2>
+Helena reconhece a aprendizagem demonstrada.
+<<if $aprendeu and not $culpou>>Miguel aprendeu contigo.<<elseif $culpou>>A amizade ficou fragilizada.<<else>>Miguel segue o seu percurso.<</if>>
+<<link "Jogar novamente">><<run Engine.restart()>><</link>>
+
+
+:: Recuperacao [final] {"position": "550,8620", "size": "100,100"}
+<div class="scene">Recuperacao · Estudante em Recuperação</div>
+<h2>Estudante em Recuperação</h2>
+Helena identifica progressos e conteúdos a consolidar.
+<<if $aprendeu and not $culpou>>Miguel aprendeu contigo.<<elseif $culpou>>A amizade ficou fragilizada.<<else>>Miguel segue o seu percurso.<</if>>
+<<link "Jogar novamente">><<run Engine.restart()>><</link>>
+
+
+:: Risco [final] {"position": "800,8620", "size": "100,100"}
+<div class="scene">Risco · Risco Académico</div>
+<h2>Risco Académico</h2>
+A avaliação fica condicionada enquanto são analisadas as inconsistências.
+<<if $aprendeu and not $culpou>>Miguel aprendeu contigo.<<elseif $culpou>>A amizade ficou fragilizada.<<else>>Miguel segue o seu percurso.<</if>>
+<<link "Jogar novamente">><<run Engine.restart()>><</link>>
+
+
+:: StoryInit {"position": "1200,100", "size": "100,100"}
+<<set $xp = 0; $integridade = 100; $tempo = 100; $reputacao = 50; $boss = 100; $vencidos = 0; $usouIA = false; $copiou = false; $validou = false; $compreendeu = false; $incompleto = false; $pediu = false; $apoiou = false; $aprendeu = false; $declarou = false; $ocultou = false; $corrigiu = false; $falsa = false; $culpou = false; $documentou = false; $plagio = false; $autoria = false; $confessou = false>>
+
+:: FecharBoss [utility] {"position": "1200,460", "size": "100,100"}
+<<if $boss <= 0>><<set $vencidos += 1; $xp += 60; $reputacao += 5>>Boss derrotado.<<else>>O risco mantém influência.<</if>>
+
+:: PassageHeader {"position": "1200,280", "size": "100,100"}
+<<set $tempo = Math.max(0,Math.min(100,$tempo)); $integridade = Math.max(0,Math.min(100,$integridade)); $reputacao = Math.max(0,Math.min(100,$reputacao)); $boss = Math.max(0,Math.min(100,$boss))>> <div class="stats">Integridade: $integridade · Tempo: $tempo · Reputação: $reputacao · XP: $xp · Influência: $boss · Bosses: $vencidos/4</div>
+
