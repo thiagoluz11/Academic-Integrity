@@ -248,3 +248,58 @@ p { margin: 0; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }
+
+/* ===== Cena grande com texto e opções lá dentro ===== */
+@media (min-width: 701px) {
+  /* a cena usa a largura toda, sem passar da altura do ecrã */
+  .is-play .play-layout:not(.cinematic) {
+    display: block;
+    position: relative;
+    width: 100%;
+    max-width: calc((100vh - 40px) * 16 / 9);
+    margin: 0 auto;
+  }
+  .is-play .play-layout:not(.cinematic) .scene-panel {
+    padding: 0;
+    border: 0;
+    background: none;
+    box-shadow: none;
+  }
+
+  /* caixa de texto dentro da cena, em baixo */
+  .is-play .play-layout:not(.cinematic) .story-panel {
+    position: absolute;
+    left: 16px;
+    right: 16px;
+    bottom: 16px;
+    max-height: 55%;
+    overflow-y: auto;
+    gap: 6px;
+    padding: 14px 18px;
+    background: rgba(14, 37, 44, 0.82);
+    border-color: rgba(255, 255, 255, 0.25);
+    color: #fff;
+  }
+  .is-play .play-layout:not(.cinematic) .story-panel > * { flex: none; }
+  .is-play .play-layout:not(.cinematic) .story-panel > .eyebrow { display: none; }
+  .is-play .play-layout:not(.cinematic) .story-panel :is(.scene-label, .boss-down) { color: var(--glow); }
+  .is-play .play-layout:not(.cinematic) .narrative-text { font-size: 17px; line-height: 1.45; }
+
+  /* opções em duas colunas */
+  .is-play .play-layout:not(.cinematic) .choices { grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 4px; }
+  .is-play .play-layout:not(.cinematic) .choice-btn { min-height: 44px; padding: 8px 12px; font-size: 15px; color: var(--ink); }
+  .is-play .play-layout:not(.cinematic) .choice-btn:only-child { grid-column: 1 / -1; }
+
+  /* desafio do capítulo, pequeno, no canto da cena */
+  .is-play .play-layout:not(.cinematic) .boss-card {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    width: 220px;
+    padding: 10px 14px;
+    background: rgba(252, 252, 250, 0.9);
+  }
+  .is-play .play-layout:not(.cinematic) .boss-card .eyebrow { display: none; }
+  .is-play .play-layout:not(.cinematic) .boss-card h2 { font-size: 16px; }
+  .is-play .play-layout:not(.cinematic) .boss-card p:not(.eyebrow) { margin: 4px 0; font-size: 13px; }
+}
